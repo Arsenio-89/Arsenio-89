@@ -40,6 +40,8 @@
 * **AWS ECS Fargate**
   * [Project 1: Containerized LMS Migration and Troubleshooting](./project-1-esc-lms.md)
 
+* **AWS CI/CD Pipeline**
+  * [Project 2: Automated CI/CD Pipeline for GlobalMart E-Commerce](./project-2-cicd-pipeline.md)
 <hr/>
 
 ## 🤳 Connect With Me
