@@ -34,6 +34,12 @@
 ## 🚨 Threat Hunting and Security Operations
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/Arsenio-89/threat-hunting-scenario-tor)**
+
+## ☁️ Cloud Engineering & Support Projects
+
+* **AWS ECS Fargate**
+  * [Project 1: Containerized LMS Migration and Troubleshooting](./project-1-esc-lms.md)
+
 <hr/>
 
 ## 🤳 Connect With Me
