@@ -35,6 +35,78 @@
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/Arsenio-89/threat-hunting-scenario-tor)**
 
+# Project 1: Containerized LMS Migration and Troubleshooting
+
+This walkthrough outlines deploying and troubleshooting a containerized Learning Management System (LMS) on AWS ECS Fargate.
+
+## Services Used
+* Amazon ECS (Fargate)
+* Amazon ECR
+* Application Load Balancer (ALB)
+* Amazon CloudWatch
+* AWS IAM & Security Groups
+
+---
+
+### 1.1 Project Overview
+Recreated EduTech Solutions' containerized LMS deployment on AWS ECS Fargate and resolved container, load balancer, and firewall issues before launch.
+
+*(Screenshot of Architecture Diagram)*
+
+---
+
+### 1.2 Setting up the AWS Environment
+Configured IAM execution roles and baseline VPC/network settings to support serverless ECS containers and CloudWatch logging.
+
+AWS Console -> IAM -> Roles -> ecsTaskExecutionRole:
+*(Screenshot of IAM Role)*
+
+---
+
+### 1.3 Container Image Preparation for LMS Frontend
+Created an Amazon ECR repository, built the LMS frontend Docker image, and pushed it to ECR.
+
+AWS Console -> Amazon ECR -> Repositories:
+*(Screenshot of Docker image inside ECR)*
+
+---
+
+### 1.4 Deploying the LMS Frontend on ECS Fargate
+Created an ECS Fargate cluster, task definition, and service connected to an Application Load Balancer.
+
+AWS Console -> Amazon ECS -> Clusters -> Services:
+*(Screenshot of ECS Service deployment)*
+
+---
+
+### 1.5 Troubleshooting ECS Containers: From Symptoms to Solutions
+Diagnosed a continuous container restart loop caused by a misconfigured health check in the task definition, then updated the revision to stabilize the tasks.
+
+AWS Console -> Amazon ECS -> Task Definitions -> Create new revision:
+*(Screenshot of fixed health check & RUNNING task)*
+
+---
+
+### 1.6 Troubleshooting and Fixing ALB Configuration Issues
+Fixed failing Target Group health checks so the Application Load Balancer could route traffic to healthy ECS tasks.
+
+AWS Console -> EC2 -> Target Groups -> Targets:
+*(Screenshot of Healthy targets)*
+
+---
+
+### 1.7 Security Group Configuration Lab: Diagnosing and Fixing ALB Access Issues
+Updated inbound rules on the ALB and ECS Security Groups to allow web traffic and verified the live LMS site loaded.
+
+AWS Console -> EC2 -> Security Groups -> Inbound rules:
+*(Screenshot of working LMS web page)*
+
+---
+
+### 1.8 Conclusion and Resource Cleanup
+Deleted the ECS service, cluster, ALB, Target Group, and ECR repository to prevent ongoing AWS charges.
+
+*(Screenshot of cleaned-up ECS dashboard)*
 <hr/>
 
 ## 🤳 Connect With Me
