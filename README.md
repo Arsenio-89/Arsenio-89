@@ -39,9 +39,14 @@
 
 * **AWS ECS Fargate**
   * [Project 1: Containerized LMS Migration and Troubleshooting](./project-1-esc-lms.md)
-
 * **AWS CI/CD Pipeline**
   * [Project 2: Automated CI/CD Pipeline for GlobalMart E-Commerce](./project-2-cicd-pipeline.md)
+* **AWS Monitoring & Security Automation**
+  * [Project 3: EC2 Monitoring & Security Auto-Remediation](./project-3-ec2-auto-remediation.md)
+* **AWS Serverless Architecture**
+  * [Project 4: Serverless Contact Form Workflow & Debugging](./project-4-serverless-contact-form.md)
+* **AWS Full-Stack Cloud Deployment**
+  * [Project 5: Full-Stack Repair Shop App Deployment & Troubleshooting](./project-5-fullstack-repair-shop.md)
 <hr/>
 
 ## 🤳 Connect With Me
