@@ -25,6 +25,8 @@ AWS Console -> IAM -> Roles -> ecsTaskExecutionRole:
 <img width="1825" height="787" alt="image" src="https://github.com/user-attachments/assets/7b6f5f17-a32e-4f5d-8a8f-cf344be6f343" />
 AWS Console -> VPC -> Create VPC:
 <img width="1821" height="669" alt="image" src="https://github.com/user-attachments/assets/335cd4ef-729d-4f5c-b074-ccbf6620baad" />
+AWS Console -> VPC -> Security Groups
+<img width="1807" height="946" alt="image" src="https://github.com/user-attachments/assets/f708b7c4-d61a-4460-8d6d-772dd7d2d729" />
 
 
 
