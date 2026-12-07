@@ -22,7 +22,8 @@ Recreated EduTech Solutions' containerized LMS deployment on AWS ECS Fargate and
 Configured IAM execution roles and baseline VPC/network settings to support serverless ECS containers and CloudWatch logging.
 
 AWS Console -> IAM -> Roles -> ecsTaskExecutionRole:
-*(Screenshot of IAM Role)*
+<img width="1825" height="787" alt="image" src="https://github.com/user-attachments/assets/7b6f5f17-a32e-4f5d-8a8f-cf344be6f343" />
+
 
 ---
 
