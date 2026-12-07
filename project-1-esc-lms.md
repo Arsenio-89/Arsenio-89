@@ -23,6 +23,7 @@ Configured IAM execution roles and baseline VPC/network settings to support serv
 
 AWS Console -> IAM -> Roles -> ecsTaskExecutionRole:
 <img width="1825" height="787" alt="image" src="https://github.com/user-attachments/assets/7b6f5f17-a32e-4f5d-8a8f-cf344be6f343" />
+<img width="1825" height="787" alt="image" src="https://github.com/user-attachments/assets/489f3dc3-27ad-4bf2-b55f-e1e2b81bc894" />
 
 
 ---
@@ -31,7 +32,7 @@ AWS Console -> IAM -> Roles -> ecsTaskExecutionRole:
 Created an Amazon ECR repository, built the LMS frontend Docker image, and pushed it to ECR.
 
 AWS Console -> Amazon ECR -> Repositories:
-*(Screenshot of Docker image inside ECR)*
+scrren shot
 
 ---
 
