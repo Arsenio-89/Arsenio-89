@@ -14,7 +14,8 @@ This walkthrough outlines deploying and troubleshooting a containerized Learning
 ### 1.1 Project Overview
 Recreated EduTech Solutions' containerized LMS deployment on AWS ECS Fargate and resolved container, load balancer, and firewall issues before launch.
 
-*(Screenshot of Architecture Diagram)*
+<img width="749" height="347" alt="image" src="https://github.com/user-attachments/assets/076f35d1-2d35-4e89-89d3-7abf084f841f" />
+
 
 ---
 
