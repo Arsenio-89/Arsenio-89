@@ -38,7 +38,12 @@ AWS Console -> VPC -> Security Groups
 Created an Amazon ECR repository, built the LMS frontend Docker image, and pushed it to ECR.
 
 AWS Console -> Amazon ECR -> Repositories:
-scrren shot
+<img width="836" height="395" alt="image" src="https://github.com/user-attachments/assets/33ceff26-adc4-49cc-98aa-fb69b797aba8" />
+
+<img width="837" height="235" alt="image" src="https://github.com/user-attachments/assets/0ec3de60-3622-4033-b37c-6a876992f778" />
+
+<img width="845" height="263" alt="image" src="https://github.com/user-attachments/assets/c4fc563c-1fb2-4c7b-9633-24b97bbf03aa" />
+
 
 ---
 
