@@ -53,6 +53,8 @@ Created an ECS Fargate cluster, task definition, and service connected to an App
 AWS Console -> Amazon ECS -> Clusters -> Services:
 <img width="1778" height="435" alt="image" src="https://github.com/user-attachments/assets/e510a6ff-3c2c-430a-8f7b-7f322886b9e9" />
 
+<img width="1741" height="703" alt="image" src="https://github.com/user-attachments/assets/97502f03-dbcc-492d-8af0-0b3828a8794c" />
+
 
 ---
 
