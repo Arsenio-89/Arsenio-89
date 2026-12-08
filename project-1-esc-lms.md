@@ -62,7 +62,8 @@ AWS Console -> Amazon ECS -> Clusters -> Services:
 Diagnosed a continuous container restart loop caused by a misconfigured health check in the task definition, then updated the revision to stabilize the tasks.
 
 AWS Console -> Amazon ECS -> Task Definitions -> Create new revision:
-*(Screenshot of fixed health check & RUNNING task)*
+<img width="1421" height="692" alt="image" src="https://github.com/user-attachments/assets/90cc7057-cd7f-4123-bd08-a2f995d0ffc2" />
+
 
 ---
 
