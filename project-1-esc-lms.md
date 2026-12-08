@@ -51,7 +51,8 @@ AWS Console -> Amazon ECR -> Repositories -> edutech-lms-frontend
 Created an ECS Fargate cluster, task definition, and service connected to an Application Load Balancer.
 
 AWS Console -> Amazon ECS -> Clusters -> Services:
-*(Screenshot of ECS Service deployment)*
+<img width="1778" height="435" alt="image" src="https://github.com/user-attachments/assets/e510a6ff-3c2c-430a-8f7b-7f322886b9e9" />
+
 
 ---
 
