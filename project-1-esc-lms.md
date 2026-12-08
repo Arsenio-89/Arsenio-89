@@ -63,6 +63,7 @@ Diagnosed a continuous container restart loop caused by a misconfigured health c
 
 AWS Console -> Amazon ECS -> Task Definitions -> Create new revision:
 <img width="1421" height="692" alt="image" src="https://github.com/user-attachments/assets/90cc7057-cd7f-4123-bd08-a2f995d0ffc2" />
+<img width="1447" height="1248" alt="image" src="https://github.com/user-attachments/assets/7c6bdf5a-e54c-4932-9d1d-148211e9d581" />
 
 
 ---
