@@ -94,4 +94,7 @@ AWS Console -> EC2 -> Security Groups -> Inbound rules:
 Deleted the ECS service, cluster, ALB, Target Group, and ECR repository to prevent ongoing AWS charges.
 
 <img width="1738" height="329" alt="image" src="https://github.com/user-attachments/assets/9a16c3a7-0bf0-459f-b7c3-b29b0cc731fc" />
+<img width="1744" height="657" alt="image" src="https://github.com/user-attachments/assets/23c9761a-2a94-4be1-858a-7623a5a62ed5" />
+<img width="1744" height="304" alt="image" src="https://github.com/user-attachments/assets/5d52cf50-2af6-47d2-8ad8-4ef1f089f5e9" />
+<img width="1744" height="287" alt="image" src="https://github.com/user-attachments/assets/40cacebc-2865-401b-947b-b58493645ac3" />
 
