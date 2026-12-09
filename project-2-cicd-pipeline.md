@@ -25,6 +25,8 @@ Configured IAM service roles for CodePipeline, CodeDeploy, and EC2 along with se
 AWS Console -> IAM -> Roles:
 <img width="1742" height="268" alt="image" src="https://github.com/user-attachments/assets/e5276e6c-f37a-4dd3-8d5c-fbdac9591466" />
 
+<img width="1743" height="321" alt="image" src="https://github.com/user-attachments/assets/59281b7d-e8d6-4fb4-93e1-7d560b7e3e77" />
+
 
 ---
 
