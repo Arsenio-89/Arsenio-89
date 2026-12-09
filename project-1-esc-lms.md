@@ -83,6 +83,7 @@ Updated inbound rules on the ALB and ECS Security Groups to allow web traffic an
 
 AWS Console -> EC2 -> Security Groups -> Inbound rules:
 <img width="1741" height="578" alt="image" src="https://github.com/user-attachments/assets/d95457ff-a426-4fd6-bce9-16e657296461" />
+<img width="1742" height="433" alt="image" src="https://github.com/user-attachments/assets/4bfa2b95-7f75-47a2-88ff-1b3162861bfb" />
 
 
 ---
