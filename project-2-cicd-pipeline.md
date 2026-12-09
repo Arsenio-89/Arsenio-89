@@ -27,6 +27,8 @@ AWS Console -> IAM -> Roles:
 
 <img width="1743" height="321" alt="image" src="https://github.com/user-attachments/assets/59281b7d-e8d6-4fb4-93e1-7d560b7e3e77" />
 
+<img width="1727" height="294" alt="image" src="https://github.com/user-attachments/assets/8bce6006-fbd1-4cf8-913f-98d19077d5b2" />
+
 
 ---
 
