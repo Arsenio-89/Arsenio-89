@@ -72,7 +72,8 @@ AWS Console -> Amazon ECS -> Task Definitions -> Create new revision:
 Fixed failing Target Group health checks so the Application Load Balancer could route traffic to healthy ECS tasks.
 
 AWS Console -> EC2 -> Target Groups -> Targets:
-*(Screenshot of Healthy targets)*
+<img width="1504" height="341" alt="image" src="https://github.com/user-attachments/assets/e815cd31-9e71-4a1d-9a3a-51f6ab8fbbfb" />
+
 
 ---
 
