@@ -73,6 +73,7 @@ Fixed failing Target Group health checks so the Application Load Balancer could 
 
 AWS Console -> EC2 -> Target Groups -> Targets:
 <img width="1504" height="341" alt="image" src="https://github.com/user-attachments/assets/e815cd31-9e71-4a1d-9a3a-51f6ab8fbbfb" />
+<img width="684" height="127" alt="image" src="https://github.com/user-attachments/assets/4e1d0a83-2d57-4b65-8edc-3792901a293e" />
 
 
 ---
