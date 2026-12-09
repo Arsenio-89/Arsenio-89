@@ -23,7 +23,8 @@ screen shot here
 Configured IAM service roles for CodePipeline, CodeDeploy, and EC2 along with security group rules allowing HTTP web traffic.
 
 AWS Console -> IAM -> Roles:
-*(Screenshot of IAM Roles)*
+<img width="1742" height="268" alt="image" src="https://github.com/user-attachments/assets/e5276e6c-f37a-4dd3-8d5c-fbdac9591466" />
+
 
 ---
 
