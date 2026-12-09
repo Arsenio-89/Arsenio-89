@@ -36,7 +36,8 @@ AWS Console -> IAM -> Roles:
 Forked the starter repository, built the production React frontend, and added the `appspec.yml` and deployment lifecycle scripts to GitHub.
 
 GitHub -> Arsenio-89/ztc-projects:
-*(Screenshot of GitHub Repository)*
+<img width="1771" height="167" alt="image" src="https://github.com/user-attachments/assets/07076e63-3493-43dd-8af4-a63a997bb708" />
+
 
 ---
 
