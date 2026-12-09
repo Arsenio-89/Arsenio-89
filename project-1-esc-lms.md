@@ -82,7 +82,8 @@ AWS Console -> EC2 -> Target Groups -> Targets:
 Updated inbound rules on the ALB and ECS Security Groups to allow web traffic and verified the live LMS site loaded.
 
 AWS Console -> EC2 -> Security Groups -> Inbound rules:
-*(Screenshot of working LMS web page)*
+<img width="1741" height="578" alt="image" src="https://github.com/user-attachments/assets/d95457ff-a426-4fd6-bce9-16e657296461" />
+
 
 ---
 
