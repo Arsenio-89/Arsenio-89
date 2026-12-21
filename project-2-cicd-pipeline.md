@@ -14,7 +14,8 @@ This walkthrough outlines building, configuring, and troubleshooting an automate
 ### 2.1 Project Overview
 Built an automated CI/CD pipeline to deploy updates from GitHub directly to an EC2 web server hosting the GlobalMart e-commerce application.
 
-screen shot here
+<img width="714" height="321" alt="image" src="https://github.com/user-attachments/assets/7f92b5c9-11fa-4274-9ef0-0961f297f4ec" />
+
 
 
 ---
