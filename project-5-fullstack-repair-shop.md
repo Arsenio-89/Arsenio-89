@@ -14,7 +14,8 @@ This walkthrough outlines deploying and troubleshooting a full-stack repair shop
 ### 5.1 Project Overview
 Deployed a multi-tier full-stack repair management application and resolved backend, database, and frontend connectivity issues.
 
-*(Screenshot of Architecture Diagram)*
+<img width="699" height="257" alt="image" src="https://github.com/user-attachments/assets/24de36c1-1919-4d14-ac3e-3a704be15d19" />
+
 
 ---
 
