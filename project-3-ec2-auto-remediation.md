@@ -14,7 +14,8 @@ This walkthrough outlines building a proactive monitoring and automated incident
 ### 3.1 Project Overview
 Built an automated security monitoring and remediation system to detect unauthorized changes or threats on EC2 instances and respond automatically.
 
-*(Screenshot of Architecture Diagram)*
+<img width="692" height="367" alt="image" src="https://github.com/user-attachments/assets/81b9580c-308a-4d45-ae31-5853a147e573" />
+
 
 ---
 
