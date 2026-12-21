@@ -14,7 +14,8 @@ This walkthrough outlines deploying and troubleshooting a serverless web contact
 ### 4.1 Project Overview
 Deployed a serverless backend workflow to process contact form submissions, store records in DynamoDB, and send email notifications via SNS.
 
-*(Screenshot of Architecture Diagram)*
+<img width="671" height="310" alt="image" src="https://github.com/user-attachments/assets/aafbda01-b619-45b9-b3ae-ec7ef45b0789" />
+
 
 ---
 
